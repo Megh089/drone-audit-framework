@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+audit_report_*.json
+audit_report_*.txt
